@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "dreamirror": {
+      "url": "https://dreamirror.tv/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${DREAMIRROR_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "DREAMIRROR_API_KEY",
+          "title": "Dreamirror API Key",
+          "description": "Create a Dreamirror site API key. It can call all enabled image and video models; no per-model authorization is needed. The key is stored in Antigravity's credential store.",
+          "link": "https://dreamirror.tv/#/api-key"
+        }
+      ]
+    }
+  }
+}

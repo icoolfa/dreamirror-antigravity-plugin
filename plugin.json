@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "dreamirror",
+  "displayName": "Dreamirror",
+  "version": "1.0.0",
+  "description": "Generate images and videos with Dreamirror, monitor tasks, and check your models and balance without leaving your workspace.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Use Dreamirror to generate a cinematic image of a rainy windowsill cat.",
+    "Use Dreamirror to turn this image into a short video.",
+    "List my Dreamirror models and check my balance."
+  ],
+  "author": {
+    "name": "Dreamirror",
+    "url": "https://dreamirror.tv/"
+  },
+  "homepage": "https://dreamirror.tv/",
+  "license": "Proprietary",
+  "keywords": [
+    "dreamirror",
+    "image-generation",
+    "video-generation",
+    "ai-media",
+    "mcp"
+  ]
+}
